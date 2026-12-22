@@ -1,0 +1,12 @@
+{
+  "structuredContent": {
+    "success": true,
+    "data": {
+      "restaurant": {"name": "Example Kitchen (synthetic)"},
+      "categories": [
+        {"title":"Rice","items":[{"name":"Lemon Rice","price":59,"isVeg":true,"inStock":1},{"name":"Sold out","price":45,"inStock":0}]},
+        {"title":"Combos","subcategories":[{"title":"Lunch","items":[{"name":"Chapati & Dal","price":65,"isVeg":true,"inStock":1}]}]}
+      ]
+    }
+  }
+}
